@@ -1467,13 +1467,13 @@
       "identifier": "https://www.arcgis.com/home/item.html?id=2dbdf56fd9a7434baaf3e3b21aa7bfa4&sublayer=0",
       "landingPage": "https://www.datalk.cz/datasets/2dbdf56fd9a7434baaf3e3b21aa7bfa4_0",
       "title": "Přírodní parky",
-      "description": "<DIV STYLE=\"text-align:Left;\"><DIV><DIV><P><SPAN>Datová sada s prostorovou lokalizací na území Libereckého kraje. </SPAN></P></DIV></DIV></DIV>",
+      "description": "<div style='text-align:Left;'><div><div><p><span>Datová sada s prostorovou lokalizací na území Libereckého kraje. </span></p></div></div></div>",
       "keyword": [
         "přírodní park",
         "opendata"
       ],
       "issued": "2025-05-29T08:59:03.000Z",
-      "modified": "2025-06-16T12:10:43.000Z",
+      "modified": "2026-12-11T11:14:31.000Z",
       "publisher": {
         "name": "Krajský úřad Libereckého kraje, odbor životního prostředí a zemědělství"
       },
@@ -1483,7 +1483,7 @@
         "hasEmail": "{{orgContactEmail}}"
       },
       "accessLevel": "public",
-      "spatial": "14.8305,50.6054,15.2703,50.9353",
+      "spatial": "14.3280,50.4700,15.6470,51.0280",
       "license": "https://creativecommons.org/publicdomain/zero/1.0",
       "category": [
         "Příroda a krajina"
@@ -1496,17 +1496,21 @@
         },
         "metadata": {
           "Esri": {
-            "CreaDate": 20250327,
-            "CreaTime": 9340000,
+            "CreaDate": 20250716,
+            "CreaTime": 23121300,
             "ArcGISFormat": 1,
-            "ArcGISProfile": "ISO19139",
+            "SyncOnce": "FALSE",
+            "scaleRange": {
+              "minScale": 500000,
+              "maxScale": 5000
+            },
             "DataProperties": {
               "itemProps": {
                 "imsContentType": {
                   "@_export": "False"
                 },
                 "itemName": {
-                  "#value": "prirodni_parky_LK",
+                  "#value": "Prirodni parky_LK ARR",
                   "@_Sync": "TRUE"
                 },
                 "nativeExtBox": {
@@ -1534,6 +1538,9 @@
                 "itemSize": {
                   "#value": 0,
                   "@_Sync": "TRUE"
+                },
+                "portalDetails": {
+                  "thumbnailURL": "https://www.arcgis.com/sharing/rest/content/items/2dbdf56fd9a7434baaf3e3b21aa7bfa4/info/thumbnail/thumbnail1796987667932.png"
                 }
               },
               "coordRef": {
@@ -1542,7 +1549,7 @@
                   "@_Sync": "TRUE"
                 },
                 "geogcsn": {
-                  "#value": "GCS_S_JTSK",
+                  "#value": "GCS_WGS_1984",
                   "@_Sync": "TRUE"
                 },
                 "csUnits": {
@@ -1550,54 +1557,61 @@
                   "@_Sync": "TRUE"
                 },
                 "projcsn": {
-                  "#value": "S-JTSK_Krovak_East_North",
+                  "#value": "WGS_1984_Web_Mercator_Auxiliary_Sphere",
                   "@_Sync": "TRUE"
                 },
                 "peXml": {
-                  "#value": "<ProjectedCoordinateSystem xsi:type='typens:ProjectedCoordinateSystem' xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xmlns:xs='http://www.w3.org/2001/XMLSchema' xmlns:typens='http://www.esri.com/schemas/ArcGIS/3.4.0'><WKT>PROJCS[&quot;S-JTSK_Krovak_East_North&quot;,GEOGCS[&quot;GCS_S_JTSK&quot;,DATUM[&quot;D_S_JTSK&quot;,SPHEROID[&quot;Bessel_1841&quot;,6377397.155,299.1528128]],PRIMEM[&quot;Greenwich&quot;,0.0],UNIT[&quot;Degree&quot;,0.0174532925199433]],PROJECTION[&quot;Krovak&quot;],PARAMETER[&quot;False_Easting&quot;,0.0],PARAMETER[&quot;False_Northing&quot;,0.0],PARAMETER[&quot;Pseudo_Standard_Parallel_1&quot;,78.5],PARAMETER[&quot;Scale_Factor&quot;,0.9999],PARAMETER[&quot;Azimuth&quot;,30.28813975277778],PARAMETER[&quot;Longitude_Of_Center&quot;,24.83333333333333],PARAMETER[&quot;Latitude_Of_Center&quot;,49.5],PARAMETER[&quot;X_Scale&quot;,-1.0],PARAMETER[&quot;Y_Scale&quot;,1.0],PARAMETER[&quot;XY_Plane_Rotation&quot;,90.0],UNIT[&quot;Meter&quot;,1.0],AUTHORITY[&quot;EPSG&quot;,5514]]</WKT><XOrigin>-33699800</XOrigin><YOrigin>-33699800</YOrigin><XYScale>133638764.24698351</XYScale><ZOrigin>-100000</ZOrigin><ZScale>10000</ZScale><MOrigin>-100000</MOrigin><MScale>10000</MScale><XYTolerance>0.001</XYTolerance><ZTolerance>0.001</ZTolerance><MTolerance>0.001</MTolerance><HighPrecision>true</HighPrecision><WKID>102067</WKID><LatestWKID>5514</LatestWKID></ProjectedCoordinateSystem>",
+                  "#value": "<ProjectedCoordinateSystem xsi:type='typens:ProjectedCoordinateSystem' xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xmlns:xs='http://www.w3.org/2001/XMLSchema' xmlns:typens='http://www.esri.com/schemas/ArcGIS/3.6.0'><WKT>PROJCS[&quot;WGS_1984_Web_Mercator_Auxiliary_Sphere&quot;,GEOGCS[&quot;GCS_WGS_1984&quot;,DATUM[&quot;D_WGS_1984&quot;,SPHEROID[&quot;WGS_1984&quot;,6378137.0,298.257223563]],PRIMEM[&quot;Greenwich&quot;,0.0],UNIT[&quot;Degree&quot;,0.0174532925199433]],PROJECTION[&quot;Mercator_Auxiliary_Sphere&quot;],PARAMETER[&quot;False_Easting&quot;,0.0],PARAMETER[&quot;False_Northing&quot;,0.0],PARAMETER[&quot;Central_Meridian&quot;,0.0],PARAMETER[&quot;Standard_Parallel_1&quot;,0.0],PARAMETER[&quot;Auxiliary_Sphere_Type&quot;,0.0],UNIT[&quot;Meter&quot;,1.0],AUTHORITY[&quot;EPSG&quot;,3857]]</WKT><XOrigin>-20037700</XOrigin><YOrigin>-30241100</YOrigin><XYScale>148923141.92838538</XYScale><ZOrigin>-100000</ZOrigin><ZScale>10000</ZScale><MOrigin>-100000</MOrigin><MScale>10000</MScale><XYTolerance>0.001</XYTolerance><ZTolerance>0.001</ZTolerance><MTolerance>0.001</MTolerance><HighPrecision>true</HighPrecision><WKID>102100</WKID><LatestWKID>3857</LatestWKID></ProjectedCoordinateSystem>",
                   "@_Sync": "TRUE"
                 }
               }
             },
-            "scaleRange": {
-              "minScale": 500000,
-              "maxScale": 5000
-            },
-            "ModDate": 20250502,
-            "ModTime": 16170200,
             "locales": {
               "locale": {
                 "@_country": "CZ",
                 "@_language": "cze"
               }
             },
-            "SyncOnce": "FALSE",
-            "SyncDate": 20250502,
-            "SyncTime": 16103700
+            "ArcGISProfile": "ISO19139",
+            "SyncDate": 20261210,
+            "SyncTime": 7461400,
+            "ModDate": 20261210,
+            "ModTime": 7461400
           },
           "dataIdInfo": {
-            "idAbs": "<DIV STYLE=\"text-align:Left;\"><DIV><DIV><P><SPAN>Datová sada s prostorovou lokalizací na území Libereckého kraje. </SPAN></P></DIV></DIV></DIV>",
-            "idCitation": {
-              "resTitle": "Přírodní parky Libereckého kraje",
-              "date": {
-                "reviseDate": "2025-04-28T00:00:00"
+            "idPurp": "Vymezeno v souladu s § 12 zákona č. 114/1992 Sb. o ochraně přírody a krajiny k ochraně krajinného rázu s významnými soustředěnými estetickými a přírodními hodnotami, který není chráněn jako zvláště chráněné území",
+            "idAbs": "<div style='text-align:Left;'><div><div><p><span>Datová sada s prostorovou lokalizací na území Libereckého kraje. </span></p></div></div></div>",
+            "searchKeys": {
+              "keyword": [
+                "přírodní park",
+                "opendata"
+              ]
+            },
+            "themeKeys": [
+              {
+                "keyword": "Přírodní park"
               },
-              "presForm": {
-                "PresFormCd": {
-                  "@_Sync": "TRUE",
-                  "@_value": "005"
-                }
+              {
+                "keyword": "krajinný ráz"
+              }
+            ],
+            "dataLang": {
+              "languageCode": {
+                "@_value": "cze"
+              },
+              "countryCode": {
+                "@_Sync": "TRUE",
+                "@_value": "CZE"
               }
             },
-            "dataExt": {
-              "exDesc": "aktualizace dat: 01.08.2022",
-              "geoEle": {
-                "GeoBndBox": {
-                  "westBL": 14.328,
-                  "eastBL": 15.647,
-                  "northBL": 51.028,
-                  "southBL": 50.47
-                }
+            "dataChar": {
+              "CharSetCd": {
+                "@_value": "004"
+              }
+            },
+            "spatRpType": {
+              "SpatRepTypCd": {
+                "@_value": "001"
               }
             },
             "idPoC": {
@@ -1618,53 +1632,12 @@
                   "@_addressType": "postal"
                 },
                 "cntPhone": {
-                  "voiceNum": "485 226 359"
+                  "voiceNum": {
+                    "#value": "485 226 359",
+                    "@_tddtty": ""
+                  }
                 }
               }
-            },
-            "searchKeys": {
-              "keyword": [
-                "přírodní park",
-                "opendata"
-              ]
-            },
-            "themeKeys": [
-              {
-                "keyword": "Přírodní park"
-              },
-              {
-                "keyword": "krajinný ráz"
-              }
-            ],
-            "idPurp": "Vymezeno v souladu s § 12 zákona č. 114/1992 Sb. o ochraně přírody a krajiny k ochraně krajinného rázu s významnými soustředěnými estetickými a přírodními hodnotami, který není chráněn jako zvláště chráněné území",
-            "idCredit": "KÚ LK, Krajský úřad Libereckého kraje",
-            "resConst": {
-              "Consts": {
-                "useLimit": "CC0 1.0"
-              }
-            },
-            "dataLang": {
-              "languageCode": {
-                "@_value": "cze"
-              },
-              "countryCode": {
-                "@_Sync": "TRUE",
-                "@_value": "CZ"
-              }
-            },
-            "dataChar": {
-              "CharSetCd": {
-                "@_value": "004"
-              }
-            },
-            "spatRpType": {
-              "SpatRepTypCd": {
-                "@_value": "001"
-              }
-            },
-            "envirDesc": {
-              "#value": "Esri ArcGIS 13.4.0.55405",
-              "@_Sync": "FALSE"
             },
             "resMaint": {
               "maintFreq": {
@@ -1673,12 +1646,45 @@
                 }
               }
             },
+            "idCitation": {
+              "resTitle": "Přírodní parky Libereckého kraje",
+              "date": {
+                "reviseDate": "2025-04-28T00:00:00"
+              },
+              "presForm": {
+                "PresFormCd": {
+                  "@_Sync": "TRUE",
+                  "@_value": "005"
+                }
+              }
+            },
+            "dataExt": {
+              "geoEle": {
+                "GeoBndBox": {
+                  "westBL": 14.328,
+                  "eastBL": 15.647,
+                  "southBL": 50.47,
+                  "northBL": 51.028
+                }
+              },
+              "exDesc": "aktualizace dat: 01.08.2022"
+            },
+            "envirDesc": {
+              "#value": "Esri ArcGIS 13.4.0.55405",
+              "@_Sync": "FALSE"
+            },
             "tpCat": {
               "TopicCatCd": {
                 "@_value": "007"
               }
             }
           },
+          "mdHrLv": {
+            "ScopeCd": {
+              "@_value": "005"
+            }
+          },
+          "mdFileID": "e15d8186f9124e1999fc18de08bf1d46",
           "mdLang": {
             "languageCode": {
               "@_value": "cze"
@@ -1688,19 +1694,15 @@
               "@_value": "CZE"
             }
           },
-          "mdHrLv": {
-            "ScopeCd": {
-              "@_value": "005"
-            }
-          },
-          "mdHrLvName": "dataset",
-          "mdFileID": "e15d8186f9124e1999fc18de08bf1d46",
           "mdChar": {
             "CharSetCd": {
               "@_value": "004"
             }
           },
-          "mdDateSt": 20250502,
+          "mdDateSt": {
+            "#value": 20261210,
+            "@_Sync": "TRUE"
+          },
           "mdContact": {
             "rpIndName": "Ing. Věra Kneysová",
             "rpOrgName": "Krajský úřad Libereckého kraje, odbor životního prostředí a zemědělství",
@@ -1709,15 +1711,67 @@
                 "delPoint": "U Jezu 642/2a",
                 "city": "Liberec 2",
                 "postCode": "461 80",
-                "country": "CZ"
+                "country": "CZ",
+                "@_addressType": ""
               },
               "cntPhone": {
-                "voiceNum": "485 226 412"
+                "voiceNum": {
+                  "#value": "485 226 412",
+                  "@_tddtty": ""
+                }
               }
             },
             "role": {
               "RoleCd": {
                 "@_value": "001"
+              }
+            }
+          },
+          "mdMaint": {
+            "maintFreq": {
+              "MaintFreqCd": {
+                "@_value": "009"
+              }
+            }
+          },
+          "refSysInfo": {
+            "RefSystem": {
+              "refSysID": {
+                "identCode": {
+                  "@_code": "5514"
+                },
+                "idCodeSpace": {
+                  "#value": "EPSG",
+                  "@_Sync": "TRUE"
+                },
+                "idVersion": {
+                  "#value": "6.18.3(9.3.1.2)",
+                  "@_Sync": "TRUE"
+                }
+              },
+              "@_dimension": ""
+            }
+          },
+          "spatRepInfo": {
+            "VectSpatRep": {
+              "geometObjs": {
+                "geoObjTyp": {
+                  "GeoObjTypCd": {
+                    "@_Sync": "TRUE",
+                    "@_value": "002"
+                  }
+                },
+                "geoObjCnt": {
+                  "#value": 0,
+                  "@_Sync": "TRUE"
+                },
+                "@_Name": "Prirodni parky_LK ARR"
+              },
+              "topLvl": {
+                "TopoLevCd": {
+                  "@_Sync": "TRUE",
+                  "@_value": "001"
+                }
               }
             }
           },
@@ -1733,7 +1787,264 @@
               }
             }
           },
+          "eainfo": {
+            "detailed": {
+              "enttyp": {
+                "enttypl": "Přírodní park",
+                "enttypd": "vymezeno k ochraně krajinného rázu s významnými soustředěnými estetickými a přírodními hodnotami, který není chráněn podle části třetí zákona č. 114/1992 Sb. o ochraně přírody v platném znění",
+                "enttypds": "zákon č. 114/1992 Sb. o ochraně přírody v platném znění",
+                "enttypt": {
+                  "#value": "Feature Class",
+                  "@_Sync": "TRUE"
+                },
+                "enttypc": {
+                  "#value": 3,
+                  "@_Sync": "FALSE"
+                }
+              },
+              "attr": [
+                {
+                  "attrlabl": {
+                    "#value": "FID",
+                    "@_Sync": "TRUE"
+                  },
+                  "attalias": {
+                    "#value": "FID",
+                    "@_Sync": "TRUE"
+                  },
+                  "attrtype": {
+                    "#value": "OID",
+                    "@_Sync": "TRUE"
+                  },
+                  "attwidth": {
+                    "#value": 4,
+                    "@_Sync": "TRUE"
+                  },
+                  "atprecis": {
+                    "#value": 0,
+                    "@_Sync": "TRUE"
+                  },
+                  "attscale": {
+                    "#value": 0,
+                    "@_Sync": "TRUE"
+                  },
+                  "attrdef": {
+                    "#value": "Internal feature number.",
+                    "@_Sync": "TRUE"
+                  },
+                  "attrdefs": {
+                    "#value": "Esri",
+                    "@_Sync": "TRUE"
+                  },
+                  "attrdomv": {
+                    "udom": {
+                      "#value": "Sequential unique whole numbers that are automatically generated.",
+                      "@_Sync": "TRUE"
+                    }
+                  }
+                },
+                {
+                  "attrlabl": {
+                    "#value": "Shape",
+                    "@_Sync": "TRUE"
+                  },
+                  "attalias": {
+                    "#value": "Shape",
+                    "@_Sync": "TRUE"
+                  },
+                  "attrtype": {
+                    "#value": "Geometry",
+                    "@_Sync": "TRUE"
+                  },
+                  "attwidth": {
+                    "#value": 0,
+                    "@_Sync": "TRUE"
+                  },
+                  "atprecis": {
+                    "#value": 0,
+                    "@_Sync": "TRUE"
+                  },
+                  "attscale": {
+                    "#value": 0,
+                    "@_Sync": "TRUE"
+                  },
+                  "attrdef": {
+                    "#value": "Feature geometry.",
+                    "@_Sync": "TRUE"
+                  },
+                  "attrdefs": {
+                    "#value": "Esri",
+                    "@_Sync": "TRUE"
+                  },
+                  "attrdomv": {
+                    "udom": {
+                      "#value": "Coordinates defining the features.",
+                      "@_Sync": "TRUE"
+                    }
+                  }
+                },
+                {
+                  "attrlabl": {
+                    "#value": "AREA",
+                    "@_Sync": "TRUE"
+                  },
+                  "attalias": {
+                    "#value": "AREA",
+                    "@_Sync": "TRUE"
+                  },
+                  "attrtype": {
+                    "#value": "Double",
+                    "@_Sync": "TRUE"
+                  },
+                  "attwidth": {
+                    "#value": 19,
+                    "@_Sync": "TRUE"
+                  },
+                  "atprecis": {
+                    "#value": 0,
+                    "@_Sync": "TRUE"
+                  },
+                  "attscale": {
+                    "#value": 0,
+                    "@_Sync": "TRUE"
+                  },
+                  "attrdef": "výměra",
+                  "attrdefs": "vypočteno geometricky",
+                  "attrdomv": {
+                    "udom": "hodnota"
+                  }
+                },
+                {
+                  "attrlabl": {
+                    "#value": "PERIMETER",
+                    "@_Sync": "TRUE"
+                  },
+                  "attalias": {
+                    "#value": "PERIMETER",
+                    "@_Sync": "TRUE"
+                  },
+                  "attrtype": {
+                    "#value": "Double",
+                    "@_Sync": "TRUE"
+                  },
+                  "attwidth": {
+                    "#value": 19,
+                    "@_Sync": "TRUE"
+                  },
+                  "atprecis": {
+                    "#value": 0,
+                    "@_Sync": "TRUE"
+                  },
+                  "attscale": {
+                    "#value": 0,
+                    "@_Sync": "TRUE"
+                  },
+                  "attrdef": "obvod území",
+                  "attrdefs": "vypočteno geometricky",
+                  "attrdomv": {
+                    "udom": "hodnota"
+                  }
+                },
+                {
+                  "attrlabl": {
+                    "#value": "VYHLASENO",
+                    "@_Sync": "TRUE"
+                  },
+                  "attalias": {
+                    "#value": "Název vyhlašovacího dokumentu",
+                    "@_Sync": "FALSE"
+                  },
+                  "attrtype": {
+                    "#value": "String",
+                    "@_Sync": "TRUE"
+                  },
+                  "attwidth": {
+                    "#value": 50,
+                    "@_Sync": "TRUE"
+                  },
+                  "atprecis": {
+                    "#value": 0,
+                    "@_Sync": "TRUE"
+                  },
+                  "attscale": {
+                    "#value": 0,
+                    "@_Sync": "TRUE"
+                  },
+                  "attrdef": "vyhlašovací dokument",
+                  "attrdefs": "vyhlašovací dokument",
+                  "attrdomv": {
+                    "udom": "Datum vyhlášení a název zřizovacího dokumentu"
+                  }
+                },
+                {
+                  "attrlabl": {
+                    "#value": "NAZEV",
+                    "@_Sync": "TRUE"
+                  },
+                  "attalias": {
+                    "#value": "Název Přírodního parku",
+                    "@_Sync": "FALSE"
+                  },
+                  "attrtype": {
+                    "#value": "String",
+                    "@_Sync": "TRUE"
+                  },
+                  "attwidth": {
+                    "#value": 50,
+                    "@_Sync": "TRUE"
+                  },
+                  "atprecis": {
+                    "#value": 0,
+                    "@_Sync": "TRUE"
+                  },
+                  "attscale": {
+                    "#value": 0,
+                    "@_Sync": "TRUE"
+                  },
+                  "attrdef": "Název Přírodního parku",
+                  "attrdefs": "vyhlašovací dokument",
+                  "attrdomv": {
+                    "udom": "Peklo\nJeštěd\nMaloskalsko"
+                  }
+                },
+                {
+                  "attrlabl": {
+                    "#value": "ID",
+                    "@_Sync": "TRUE"
+                  },
+                  "attalias": {
+                    "#value": "ID",
+                    "@_Sync": "TRUE"
+                  },
+                  "attrtype": {
+                    "#value": "Integer",
+                    "@_Sync": "TRUE"
+                  },
+                  "attwidth": {
+                    "#value": 5,
+                    "@_Sync": "TRUE"
+                  },
+                  "atprecis": {
+                    "#value": 5,
+                    "@_Sync": "TRUE"
+                  },
+                  "attscale": {
+                    "#value": 0,
+                    "@_Sync": "TRUE"
+                  }
+                }
+              ],
+              "@_Name": "Prirodni parky_LK ARR"
+            }
+          },
           "distInfo": {
+            "distFormat": {
+              "formatName": {
+                "#value": "Shapefile",
+                "@_Sync": "TRUE"
+              },
+              "formatVer": 1
+            },
             "distTranOps": {
               "transSize": {
                 "#value": 0,
@@ -1742,142 +2053,11 @@
               "onLineSrc": {
                 "linkage": "https://www.datalk.cz/search?collection=Dataset"
               }
-            },
-            "distFormat": {
-              "formatName": "Shapefile",
-              "formatVer": 1
             }
           },
-          "refSysInfo": {
-            "RefSystem": {
-              "refSysID": {
-                "identCode": {
-                  "@_code": "5514"
-                },
-                "idCodeSpace": "EPSG",
-                "idVersion": "7.7(10.1.0)"
-              },
-              "@_dimension": ""
-            }
-          },
-          "mdMaint": {
-            "maintFreq": {
-              "MaintFreqCd": {
-                "@_value": "009"
-              }
-            }
-          },
-          "eainfo": {
-            "detailed": {
-              "enttyp": {
-                "enttypl": "Přírodní park",
-                "enttypd": "vymezeno k ochraně krajinného rázu s významnými soustředěnými estetickými a přírodními hodnotami, který není chráněn podle části třetí zákona č. 114/1992 Sb. o ochraně přírody v platném znění",
-                "enttypds": "zákon č. 114/1992 Sb. o ochraně přírody v platném znění",
-                "enttypt": "Feature Class",
-                "enttypc": 3
-              },
-              "attr": [
-                {
-                  "attrlabl": "FID",
-                  "attalias": "FID",
-                  "attrtype": "OID",
-                  "attwidth": 4,
-                  "atprecis": 0,
-                  "attscale": 0,
-                  "attrdef": "Internal feature number.",
-                  "attrdefs": "Esri",
-                  "attrdomv": {
-                    "udom": "Sequential unique whole numbers that are automatically generated."
-                  }
-                },
-                {
-                  "attrlabl": "Shape",
-                  "attalias": "Shape",
-                  "attrtype": "Geometry",
-                  "attwidth": 0,
-                  "atprecis": 0,
-                  "attscale": 0,
-                  "attrdef": "Feature geometry.",
-                  "attrdefs": "Esri",
-                  "attrdomv": {
-                    "udom": "Coordinates defining the features."
-                  }
-                },
-                {
-                  "attrlabl": "AREA",
-                  "attalias": "AREA",
-                  "attrtype": "Double",
-                  "attwidth": 19,
-                  "atprecis": 18,
-                  "attscale": 4,
-                  "attrdef": "výměra",
-                  "attrdefs": "vypočteno geometricky",
-                  "attrdomv": {
-                    "udom": "hodnota"
-                  }
-                },
-                {
-                  "attrlabl": "PERIMETER",
-                  "attalias": "PERIMETER",
-                  "attrtype": "Double",
-                  "attwidth": 19,
-                  "atprecis": 18,
-                  "attscale": 4,
-                  "attrdef": "obvod území",
-                  "attrdefs": "vypočteno geometricky",
-                  "attrdomv": {
-                    "udom": "hodnota"
-                  }
-                },
-                {
-                  "attrlabl": "VYHLASENO",
-                  "attalias": "Název vyhlašovacího dokumentu",
-                  "attrtype": "String",
-                  "attwidth": 50,
-                  "atprecis": 0,
-                  "attscale": 0,
-                  "attrdef": "vyhlašovací dokument",
-                  "attrdefs": "vyhlašovací dokument",
-                  "attrdomv": {
-                    "udom": "Datum vyhlášení a název zřizovacího dokumentu"
-                  }
-                },
-                {
-                  "attrlabl": "NAZEV",
-                  "attalias": "Název Přírodního parku",
-                  "attrtype": "String",
-                  "attwidth": 50,
-                  "atprecis": 0,
-                  "attscale": 0,
-                  "attrdef": "Název Přírodního parku",
-                  "attrdefs": "vyhlašovací dokument",
-                  "attrdomv": {
-                    "udom": "Peklo\nJeštěd\nMaloskalsko"
-                  }
-                }
-              ],
-              "@_Name": "prirodni_parky_LK"
-            }
-          },
-          "spatRepInfo": {
-            "VectSpatRep": {
-              "topLvl": {
-                "TopoLevCd": {
-                  "@_Sync": "TRUE",
-                  "@_value": "001"
-                }
-              },
-              "geometObjs": {
-                "geoObjTyp": {
-                  "GeoObjTypCd": {
-                    "@_Sync": "TRUE",
-                    "@_value": "002"
-                  }
-                },
-                "geoObjCnt": 0,
-                "@_Name": "prirodni_parky_LK"
-              }
-            }
+          "mdHrLvName": {
+            "#value": "dataset",
+            "@_Sync": "TRUE"
           },
           "spdoinfo": {
             "ptvctinf": {
@@ -1906,7 +2086,7 @@
                   "#value": "FALSE",
                   "@_Sync": "TRUE"
                 },
-                "@_Name": "prirodni_parky_LK"
+                "@_Name": "Prirodni parky_LK ARR"
               }
             }
           },
