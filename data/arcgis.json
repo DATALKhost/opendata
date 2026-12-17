@@ -8777,7 +8777,7 @@
         "osobní údaje"
       ],
       "issued": "2024-03-06T13:53:12.000Z",
-      "modified": "2026-03-26T09:17:02.000Z",
+      "modified": "2026-12-16T13:03:29.000Z",
       "publisher": {
         "name": "{{source}}"
       },
@@ -8787,7 +8787,7 @@
         "hasEmail": "{{orgContactEmail}}"
       },
       "accessLevel": "public",
-      "spatial": "0.0000,0.0000,0.0000,0.0000",
+      "spatial": "14.2152,50.3323,15.8129,51.0331",
       "license": "https://creativecommons.org/publicdomain/zero/1.0",
       "category": [
         "Správa a rozvoj území"
@@ -8807,7 +8807,7 @@
             "DataProperties": {
               "itemProps": {
                 "portalDetails": {
-                  "thumbnailURL": "https://www.arcgis.com/sharing/rest/content/items/93c69d41e65c46cf919ebe851da95d0b/info/thumbnail/thumbnail1764587406389.png"
+                  "thumbnailURL": "https://www.arcgis.com/sharing/rest/content/items/93c69d41e65c46cf919ebe851da95d0b/info/thumbnail/thumbnail.JPEG"
                 }
               }
             },
@@ -8825,10 +8825,22 @@
             "dataExt": {
               "geoEle": {
                 "GeoBndBox": {
-                  "westBL": 0,
-                  "eastBL": 0,
-                  "northBL": 0,
-                  "southBL": 0
+                  "westBL": {
+                    "#value": 14.215168,
+                    "@_Sync": "FALSE"
+                  },
+                  "eastBL": {
+                    "#value": 15.812873,
+                    "@_Sync": "FALSE"
+                  },
+                  "northBL": {
+                    "#value": 51.033097,
+                    "@_Sync": "FALSE"
+                  },
+                  "southBL": {
+                    "#value": 50.332294,
+                    "@_Sync": "FALSE"
+                  }
                 }
               }
             },
